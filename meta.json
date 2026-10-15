@@ -1,6 +1,6 @@
 {
   "title": "纤雪",
-  "version_tag": "v1.1",
+  "version_tag": "v1.1.1",
   "type": "project",
   "children": [
     { "name": "profile.md", "type": "file" },
