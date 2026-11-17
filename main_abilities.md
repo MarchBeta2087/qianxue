@@ -14,16 +14,16 @@
 - TypeScript：仅了解，还没写过。
 - Rust：仅了解，还没写过。
 - Go：仅了解，还没写过。
-- Haskell：直到 2026 年 9 月才了解，计划 2026 年 11 月开始自学。
+- Haskell：直到 2026 年 9 月才了解，并从 2026 年 11 月开始自学。
 
 ## 其他的电脑操作能力
 
 - 数据库：了解，但只会写最简单的 `SELECT * FROM {table}`（这里的 `{table}` 是一个代称，可能是 `Customers`，也可能是 `Missions`），并且也只接触过 SQL Server 2008(而且还是在父亲指导下接触)，主要用来练手。
-- Linux 指令：仅了解，完全没用过。
+- Linux 指令：仅了解，之前完全没用过。2026 年 11 月开始自学。
 - 办公软件：常用 WPS Office，熟悉基本的“WPS 文字”文档排版，能用“WPS 表格”做一些简单的统计表和计算小工具，熟悉“WPS 演示”动画。
 - 画图软件：能使用 Windows 上的 GIMP 制作一些简单的插图。
 - 网页设计：会做一些简单的 HTML + CSS 网页。
 
 ## AI 使用能力
 
-李汐涵是从 2025 年开始接触 AI 的。她最早使用的大语言模型是 DeepSeek R1，她经常向 DeepSeek 询问日常和学习方面的问题。目前，她最常使用的大语言模型是 DeepSeek V4 Flash。
+李汐涵是从 2025 年开始接触 AI 的。她最早使用的大语言模型是 DeepSeek R1，她经常向 DeepSeek 询问日常和学习方面的问题。目前，她最常使用的大语言模型是 DeepSeek V4 Flash，后来又换成了 DeepSeek-V4.1-Flash-1017(`deepseek-flash`)，2026 年 11 月 16 日，她开始用 DeepSeek API 了。
