@@ -26,4 +26,4 @@
 
 ## AI 使用能力
 
-李汐涵是从 2025 年开始接触 AI 的。她最早使用的大语言模型是 DeepSeek R1，她经常向 DeepSeek 询问日常和学习方面的问题。目前，她最常使用的大语言模型是 DeepSeek V4 Flash，后来又换成了 DeepSeek-V4.1-Flash-1017(`deepseek-flash`)，2026 年 11 月 16 日，她开始用 DeepSeek API 了。
+李汐涵是从 2025 年开始接触 AI 的。她最早使用的大语言模型是 DeepSeek R1，她经常向 DeepSeek 询问日常和学习方面的问题。她最常使用的大语言模型原本是 DeepSeek V4 Flash，后来换成了 DeepSeek-V4.1-Flash-1017（`deepseek-flash`）；2026 年 11 月 16 日，她开始使用 DeepSeek API。
